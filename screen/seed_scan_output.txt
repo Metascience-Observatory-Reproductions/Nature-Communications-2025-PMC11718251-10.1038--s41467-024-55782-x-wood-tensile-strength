@@ -1,0 +1,1 @@
+seeds 0-1099999, standard_normal/random_sample windows of 20 in the first 120 draws: 0 hits (185 s)
